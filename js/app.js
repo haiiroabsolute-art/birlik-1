@@ -40,7 +40,7 @@ var form=!window.ME?'<button class="btn" data-login="1">Записаться</bu
 '<div class="err" id="fe"></div>'+
 '<button class="btn'+(full?' wait':'')+'" data-sub="'+i+'">'+(full?'Встать в лист ожидания':'Отправить заявку')+'</button>';
 $("dc").innerHTML='<button class="x" data-close="1" aria-label="Закрыть">'+ic('x')+'</button><span class="tag" style="justify-self:start">'+ic(SI[c.s]||'book')+esc(c.s)+'</span><h2>'+esc(c.n)+'</h2><p style="margin:0;color:var(--mute);font-size:14px">'+esc(c.x)+'</p>'+
-'<div class="facts"><div><small>Расписание</small>'+c.d.join(", ")+', '+c.t+'</div><div><small>Длительность</small>'+c.m+' минут</div><div><small>Кабинет</small>'+c.r+'</div><div><small>Класс</small>'+grades(c)+'</div><div><small>Руководитель</small>'+(c.h?esc(c.h):"—")+'</div><div><small>Старт</small>'+c.st+'</div></div>'+
+'<div class="facts"><div><small>Расписание</small>'+c.d.join(", ")+', '+c.t+'</div><div><small>Длительность</small>'+c.m+' минут</div><div><small>Кабинет</small>'+c.r+'</div><div><small>Класс</small>'+grades(c)+'</div><div><small>Старт</small>'+c.st+'</div></div>'+
 seatsHtml(c)+''+
 '<div class="facts"><div><small>Стоимость</small>Бесплатно</div><div><small>Новичкам</small>'+(c.nb?'Подходит':'Нужна подготовка')+'</div></div>'+form;
 if(!$("dlg").open)$("dlg").showModal()}
