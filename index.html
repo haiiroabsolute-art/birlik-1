@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Birlik: запись в кружки и секции школы-гимназии №19 имени Т. Айберген">
+<title>Birlik · Т. Айберген атындағы №19 мектеп-гимназия</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f7a9f'/%3E%3Ctext x='32' y='44' font-size='36' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EB%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("birlik-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="brand">
+<div class="logo">B</div>
+<div><b>Birlik</b><span>Т. Айберген атындағы №19 мектеп-гимназия</span></div>
+<button class="mine" id="mine"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Мои записи · <span id="mc">0</span></button><button class="mine" id="lang" style="margin-left:0">ҚАЗ</button><button class="mine" id="theme" style="margin-left:0" aria-label="Сменить тему"></button><div id="auth"></div>
+</div>
+<section class="hero"><span class="pill">Альфа-версия</span><h1>Birlik</h1><p>Найди кружок по интересам, запишись и найди друзей</p><a class="cta" href="#allh">Выбрать кружок</a><div class="stats" id="stats"></div><div class="fl" id="fl"></div></section>
+
+
+<div class="chips" id="tabs" style="margin-bottom:14px"><button class="chip on" data-tab="1">Кружки</button><button class="chip" data-tab="2">Уровни и достижения</button><button class="chip" data-tab="3">Рейтинг</button><button class="chip" data-tab="4" id="t4" hidden>Мои заявки</button><button class="chip" data-tab="5" id="t5" hidden>Админ-панель</button></div>
+<div id="v1">
+<div id="rec"></div>
+<h2 class="sec" id="allh">Все кружки</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Поиск: «шахматы», «Python», фамилия педагога">
+<div class="chips" id="chips"></div>
+<div class="row">
+<select id="day"><option value="">Любой день</option><option>Пн</option><option>Вт</option><option>Ср</option><option>Чт</option><option>Пт</option></select>
+<select id="grade"><option value="">Любой класс</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option></select>
+<select id="sort"><option value="">По умолчанию</option><option value="free">Больше свободных мест</option><option value="time">По времени начала</option></select>
+</div>
+</div>
+<label class="chk"><input type="checkbox" id="nb"> Подходит новичкам</label>
+<p class="count" id="count"></p>
+<div class="grid" id="grid"></div>
+</div>
+<div id="v2" hidden></div>
+<div id="v3" hidden></div>
+<div id="v4" hidden></div>
+<div id="v5" hidden></div>
+
+<footer>
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><b>Вопросы по записи:</b>&nbsp;педагог дополнительного образования, каб. 105</span>
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>7-(000)-(000)-00-00 · Пн–Пт, 9:00–17:00</span>
+<span>Альфа-версия: данные демонстрационные.</span>
+</footer>
+</div>
+
+<dialog id="dlg"><div class="dl" id="dc"></div></dialog>
+<dialog id="adlg"><div class="dl" id="ac"></div></dialog>
+<div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
